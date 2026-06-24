@@ -1,0 +1,4 @@
+interface:
+  display_name: "TTRL IsaacLab Editor"
+  short_description: "Route TTRL IsaacLab repository edits safely"
+  default_prompt: "Use $ttrl-isaaclab-editor to route a TTRL repository change to the right files and checks."
